@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+lightgbm
+catboost
+shap
+# Agent and UI dependencies will be added after integration testing.
